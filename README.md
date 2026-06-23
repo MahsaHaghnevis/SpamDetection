@@ -73,18 +73,32 @@ spam → 1
 ## Project Structure
 
 ```text
+## Project Structure
+
+```text
 spam-svd-project/
 │
 ├── data/
-│   └── spam.csv
+│   └── spamCollection.csv
 │
 ├── outputs/
 │   ├── figures/
+│   │   ├── logistic_vs_neural_network_comparison.png
+│   │   └── model_comparison_chart.png
+│   │
 │   └── results/
+│       ├── logistic_vs_neural_network_comparison.csv
+│       └── model_comparison_results.csv
 │
-├── model_2_real_dataset.ipynb
-├── model_4_tfidf_svd_neural_network.ipynb
-├── model_comparison_lr_vs_nn.ipynb
+├── SmallDataModel/
+│   ├── BOWShortData.ipynb
+│   ├── SVDShortData.ipynb
+│   ├── TFIDFWithoutSVD.ipynb
+│   └── shortModelComparison.ipynb
+│
+├── SpamClassifier.ipynb
+├── NNSpamClassifier.ipynb
+├── comparison.ipynb
 │
 ├── requirements.txt
 ├── README.md
