@@ -1,4 +1,4 @@
 Model,Accuracy,Precision,Recall,F1-score
-BoW + SVD + Logistic Regression,0.5,0.5,1.0,0.666667
-TF-IDF + SVD + Logistic Regression,0.5,0.5,1.0,0.666667
-TF-IDF without SVD + Logistic Regression,0.5,0.5,1.0,0.666667
+BoW + SVD + Logistic Regression,0.977578,0.976923,0.852349,0.910394
+TF-IDF + SVD + Logistic Regression,0.9713,0.872611,0.919463,0.895425
+TF-IDF without SVD + Logistic Regression,0.976682,0.992,0.832215,0.905109
